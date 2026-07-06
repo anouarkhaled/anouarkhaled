@@ -6,7 +6,7 @@ I build **RAG systems**, **LLM agents**, and **real-time data pipelines** — fr
 
 - 🔭 Currently: building AI-assisted tools for financial analysis (RAG, LangGraph agents)
 - 🌱 Exploring: agentic architectures, Model Context Protocol (MCP), streaming data systems
-- 📫 Reach me: [anouar.khaled2002@gmail.com](mailto:anouar.khaled2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anouar-khaled-a57047305/)
+- 📫 Reach me: [anouar.khaled2002@gmail.com](mailto:anouar.khaled2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/Lanouar-khaled-a57047305/)
 
 ---
 
