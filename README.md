@@ -14,10 +14,10 @@ I build **RAG systems**, **LLM agents**, and **real-time data pipelines** — fr
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Custom RAG Pipeline**](https://github.com/anouarkhaled/rag-project) | Retrieval-Augmented Generation built from scratch: overlap-based chunking, Sentence Transformers embeddings, persistent FAISS vector store, and context-grounded generation with Groq (Llama 3.3 70B), served through a FastAPI REST API | `Python` `FAISS` `Sentence Transformers` `Groq` `FastAPI` |
-| [**AI Clustering & Insight Dashboard**](https://github.com/anouarkhaled/ai-clustering-dashboard) | Interactive end-to-end cluster analysis: automated preprocessing, PCA/t-SNE/UMAP, 5 clustering algorithms, quality metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz), and LLM-generated insight reports | `Python` `Streamlit` `Scikit-Learn` `Plotly` `Groq` |
-| [**Real-Time Fraud Detection Pipeline**](https://github.com/anouarkhaled/realtime-fraud-pipeline) | Streaming pipeline ingesting transaction events with Kafka, stateful fraud-detection rules in Spark Streaming, and live Grafana dashboards on InfluxDB — fully orchestrated with Docker Compose | `Kafka` `Spark Streaming` `InfluxDB` `Grafana` `Docker` |
-| [**Sports Activity Recognition & Correction**](https://github.com/anouarkhaled/sports-activity-recognition) | Computer vision system extracting body keypoints with MediaPipe and classifying exercises with an LSTM, with real-time corrective feedback in a Streamlit app | `TensorFlow` `LSTM` `MediaPipe` `OpenCV` `Streamlit` |
+| [**Custom RAG Pipeline**](https://github.com/anouarkhaled/Rag_project) | Retrieval-Augmented Generation built from scratch: overlap-based chunking, Sentence Transformers embeddings, persistent FAISS vector store, and context-grounded generation with Groq (Llama 3.3 70B), served through a FastAPI REST API | `Python` `FAISS` `Sentence Transformers` `Groq` `FastAPI` |
+| [**AI Clustering & Insight Dashboard**](https://github.com/anouarkhaled/AI-Clustering_Insight-Dashboard) | Interactive end-to-end cluster analysis: automated preprocessing, PCA/t-SNE/UMAP, 5 clustering algorithms, quality metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz), and LLM-generated insight reports | `Python` `Streamlit` `Scikit-Learn` `Plotly` `Groq` |
+| [**Real-Time Fraud Detection Pipeline**]((https://github.com/anouarkhaled/projet_fraud_detection)) | Streaming pipeline ingesting transaction events with Kafka, stateful fraud-detection rules in Spark Streaming, and live Grafana dashboards on InfluxDB — fully orchestrated with Docker Compose | `Kafka` `Spark Streaming` `InfluxDB` `Grafana` `Docker` |
+| [**Sports Activity Recognition & Correction**](https://github.com/MohamedRjeb1/Activity_recognition) | Computer vision system extracting body keypoints with MediaPipe and classifying exercises with an LSTM, with real-time corrective feedback in a Streamlit app | `TensorFlow` `LSTM` `MediaPipe` `OpenCV` `Streamlit` |
 
 ---
 
